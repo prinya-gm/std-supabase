@@ -24,7 +24,7 @@ export function StudentTable({ students, loading, onEdit, onDelete, onPrint }: S
   if (loading) {
     return (
       <div className="flex flex-col items-center justify-center py-16 text-slate-500">
-        <div className="h-8 w-8 animate-spin rounded-full border-4 border-indigo-200 border-t-indigo-600 mb-3" />
+        <div className="h-8 w-8 animate-spin rounded-full border-4 border-emerald-200 border-t-emerald-600 mb-3" />
         <p className="text-sm">กำลังโหลดข้อมูลนักเรียน...</p>
       </div>
     );
@@ -57,7 +57,7 @@ export function StudentTable({ students, loading, onEdit, onDelete, onPrint }: S
           {students.map((student) => (
             <tr
               key={student.sid}
-              className="hover:bg-indigo-50/40 transition-colors"
+              className="hover:bg-emerald-50/40 transition-colors"
             >
               <td className="py-3.5 px-5">
                 {student.image ? (
@@ -72,7 +72,7 @@ export function StudentTable({ students, loading, onEdit, onDelete, onPrint }: S
                   </div>
                 )}
               </td>
-              <td className="py-3.5 px-5 font-mono font-medium text-indigo-600">
+              <td className="py-3.5 px-5 font-mono font-medium text-emerald-700">
                 {student.sid}
               </td>
               <td className="py-3.5 px-5 font-medium text-slate-900">
@@ -95,7 +95,7 @@ export function StudentTable({ students, loading, onEdit, onDelete, onPrint }: S
                   <button
                     type="button"
                     onClick={() => onEdit(student)}
-                    className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-medium text-indigo-700 bg-indigo-50 hover:bg-indigo-100 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-medium text-emerald-700 bg-emerald-50 hover:bg-emerald-100 transition-colors cursor-pointer"
                     title="แก้ไข"
                   >
                     <Pencil className="h-3.5 w-3.5" />

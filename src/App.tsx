@@ -159,7 +159,7 @@ export default function App() {
   if (authLoading) {
     return (
       <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center text-slate-500">
-        <div className="h-9 w-9 animate-spin rounded-full border-4 border-indigo-200 border-t-indigo-600 mb-3" />
+        <div className="h-9 w-9 animate-spin rounded-full border-4 border-emerald-200 border-t-emerald-600 mb-3" />
         <p className="text-sm">กำลังตรวจสอบสถานะการเข้าสู่ระบบ...</p>
       </div>
     );
@@ -175,7 +175,7 @@ export default function App() {
         {/* Header */}
         <header className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-md shadow-indigo-600/20">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-md shadow-emerald-600/20">
               <GraduationCap className="h-6 w-6" />
             </div>
             <div>
@@ -201,7 +201,7 @@ export default function App() {
             <button
               type="button"
               onClick={handleOpenCreate}
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-emerald-700 transition-colors cursor-pointer"
             >
               <Plus className="h-4 w-4" />
               เพิ่มนักเรียน
@@ -245,7 +245,7 @@ export default function App() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="ค้นหารหัส, ชื่อ, หรือเบอร์โทร..."
-                className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-10 pr-4 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-10 pr-4 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
               />
             </div>
 

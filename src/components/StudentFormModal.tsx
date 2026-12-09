@@ -162,10 +162,10 @@ export function StudentFormModal({
                   accept="image/*"
                   onChange={(e) => void handleImageChange(e)}
                   disabled={submitting || compressing}
-                  className="block w-full text-xs text-slate-600 file:mr-3 file:rounded-lg file:border-0 file:bg-indigo-50 file:px-3 file:py-2 file:text-xs file:font-medium file:text-indigo-700 hover:file:bg-indigo-100 file:cursor-pointer cursor-pointer"
+                  className="block w-full text-xs text-slate-600 file:mr-3 file:rounded-lg file:border-0 file:bg-emerald-50 file:px-3 file:py-2 file:text-xs file:font-medium file:text-emerald-700 hover:file:bg-emerald-100 file:cursor-pointer cursor-pointer"
                 />
                 {compressing && (
-                  <p className="text-xs text-indigo-600">กำลังลดขนาดรูปภาพ...</p>
+                  <p className="text-xs text-emerald-600">กำลังลดขนาดรูปภาพ...</p>
                 )}
                 {imageSizeKB !== null && !compressing && (
                   <p className="text-xs text-emerald-600">
@@ -190,7 +190,7 @@ export function StudentFormModal({
               placeholder="เช่น 69319010001"
               disabled={submitting || Boolean(editingStudent)}
               autoFocus={!editingStudent}
-              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 disabled:bg-slate-100 disabled:text-slate-500"
+              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 disabled:bg-slate-100 disabled:text-slate-500"
             />
           </div>
 
@@ -206,7 +206,7 @@ export function StudentFormModal({
               placeholder="เช่น นายสมชาย ใจดี"
               disabled={submitting}
               autoFocus={Boolean(editingStudent)}
-              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
             />
           </div>
 
@@ -221,7 +221,7 @@ export function StudentFormModal({
               onChange={(e) => setPhone(e.target.value)}
               placeholder="เช่น 0812345678"
               disabled={submitting}
-              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
             />
           </div>
 
@@ -237,7 +237,7 @@ export function StudentFormModal({
             <button
               type="submit"
               disabled={submitting || compressing}
-              className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 disabled:opacity-50 transition-colors cursor-pointer"
+              className="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700 disabled:opacity-50 transition-colors cursor-pointer"
             >
               {submitting ? 'กำลังบันทึก...' : editingStudent ? 'บันทึกการแก้ไข' : 'เพิ่มข้อมูล'}
             </button>
